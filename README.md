@@ -1,4 +1,4 @@
-(# DEADTOOL.bat - UNNEVERSAL BAT INTENDED FOR...
+# DEADTOOL.bat - UNNEVERSAL BAT INTENDED FOR...
 
 FUNCTIONS:
 
@@ -14,6 +14,6 @@ FUNCTIONS:
 
 [6] Timestamps - ALLOWS YOU TO CHANGE THE CREATION, LAST ACCESS, AND LAST WRITE DATE FOR ANY FILE
 
-(BY: ITTM20230 (⭐NARK0MAN⭐) | D3ADTE@M))
+(BY: ITTM20230 (⭐NARK0MAN⭐) | D3ADTE@M)
 
 -------------------------------------------------------------------------------------------------------
