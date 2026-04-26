@@ -1,2 +1,19 @@
-# IMultitool
-Multitool
+(# DEADTOOL.bat - UNN3V3RSAL B@TNIK INTEND3D FOR...
+
+FUNCTIONS:
+
+[1] Saved Wi-Fi Password - DISPLAYS SAVED INTERNET PASSWORDS
+
+[2] Active connections - DISPLAYS INFORMATION ABOUT NETWORK CONNECTIONS
+
+[3] Local IP + all adapters - ALMOST THE SAME AS THE SECOND ONE
+
+[4] Scan the local network - PERFORMS TRACE IP OR WEBSITE
+
+[5] RDSploit - AUTOMATES CONNECTION TO A REMOTE WORKSTATION (RDP) WITH TEMPORARY SAVING OF ACCOUNT DATA
+
+[6] Timestamps - ALLOWS YOU TO CHANGE THE CREATION, LAST ACCESS, AND LAST WRITE DATE FOR ANY FILE
+
+(BY: ITTM20230 (⭐NARK0MAN⭐) | D3ADTE@M))
+
+-------------------------------------------------------------------------------------------------------
